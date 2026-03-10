@@ -1,0 +1,28 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+bin/
+include/
+lib/
+share/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# macOS (Essencial para quem usa Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Selenium / Drivers
+*.log
+ghostdriver.log
+chromedriver
+geckodriver
+
+# VS Code
+.vscode/
